@@ -1,5 +1,5 @@
 {% set name = "symbolfit" %}
-{% set version = "0.3.0" %}
+{% set version = "0.4.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/symbolfit-{{ version }}.tar.gz
-  sha256: a23d0eba4a8599be8ea69b4cfe553893fa4648ede0920ba77165f95e74537b5d
+  sha256: fe34958e9b162a1a506307648a7a37e2f12c697a61b4e92636d7d2cc7f44733a
 
 build:
   noarch: python
